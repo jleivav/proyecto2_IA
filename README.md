@@ -11,7 +11,19 @@ El catálogo contiene 93 artistas, 109 álbumes y 97 canciones. La entrega 1 ori
 se conserva en `main.pl` y `conocimiento.pl`. La comparación web utiliza el mismo
 catálogo ampliado en ambos motores.
 
-## Ejecutar localmente
+## Tecnologías
+
+Python 3.10+, SQLite, SWI-Prolog y Gemini. El modo Datos funciona sin clave ni conexión a internet.
+
+## Funcionalidades
+
+- Consultas sobre artistas, álbumes y canciones de rock y metal en el catálogo del proyecto.
+- Tres modos: Datos (SQLite), Prolog y Gemini con consultas validadas a SQLite.
+- La interfaz permite ver la consulta, los datos de respaldo y el tiempo de respuesta.
+
+## Inicio rápido
+
+### Ejecutar localmente
 
 Se necesita Python 3.10 o superior. Para iniciar la web no hay paquetes Python
 adicionales que instalar:
@@ -39,7 +51,7 @@ Las preguntas son independientes, sin memoria conversacional. Para consultar una
 canción en Datos o Prolog conviene poner su título entre comillas. «Ver consulta y
 datos» muestra la evidencia y el tiempo de cada respuesta.
 
-## Organización
+## Estructura del proyecto
 
 | Carpeta o archivo | Contenido |
 | --- | --- |
